@@ -2,7 +2,7 @@ import psutil
 import shutil
 from datetime import datetime
 
-DISK_WARN_PERCENT = 80
+DISK_WARN_PERCENT = 90
 MEM_WARN_PERCENT = 80
 CPU_WARN_PERCENT = 80
 
